@@ -59,7 +59,7 @@ async def test_only_the_allowed_model_is_ever_picked(tmp_path):
             route,
             REQUEST,
             TARGETS,
-            agent_name="release-reviewer",
+            agent_name="test-agent",
             agent_digest="sha256:x",
             run_id="r1",
             command=command,
